@@ -75,7 +75,14 @@ main { padding: 40px clamp(16px, 5vw, 64px) 80px; max-width: 860px; margin: 0 au
     repeating-radial-gradient(circle at 12% 110%, transparent 0 9px, rgba(75,59,168,.10) 9px 10px),
     repeating-radial-gradient(circle at 95% -20%, transparent 0 11px, rgba(27,36,48,.07) 11px 12px);
 }
-.datapage > *:not(.guilloche) { position: relative; }
+/* Canvas engraving (assets/js/engraving.js) replaces the CSS guilloche when it runs. */
+.plate, .rosette { position: absolute; pointer-events: none; display: none; }
+.plate { top: 0; left: 0; width: 100%; }
+.rosette { width: clamp(220px, 46vw, 380px); aspect-ratio: 1; right: calc(-1 * clamp(60px, 10vw, 130px)); top: 24px; opacity: .45; }
+.rosette canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.datapage.engraved .guilloche { display: none; }
+.datapage.engraved .plate, .datapage.engraved .rosette { display: block; }
+.datapage > *:not(.guilloche):not(.plate):not(.rosette) { position: relative; }
 .dp-head { display: flex; justify-content: space-between; gap: 12px; font: 500 .8rem var(--mono); color: var(--ink-soft); margin-bottom: 20px; }
 .dp-head p { margin: 0; }
 .dp-grid { display: grid; grid-template-columns: 180px 1fr; gap: 28px; align-items: start; }
@@ -181,6 +188,7 @@ main { padding: 40px clamp(16px, 5vw, 64px) 80px; max-width: 860px; margin: 0 au
   .bar-links { gap: 14px; overflow-x: auto; font-size: .88rem; }
   .dp-grid { grid-template-columns: 1fr; }
   .dp-photo img { width: 120px; height: 150px; }
+  .rosette { top: 24px; right: -70px; opacity: .6; }
   .fields > div { grid-template-columns: 80px 1fr; }
   .timeline > li, .toolkit > div { grid-template-columns: 1fr; gap: 4px; }
   .cred-grid { grid-template-columns: 1fr; }

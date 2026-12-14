@@ -46,6 +46,8 @@
   <!-- ===== Data page (always visible) ===== -->
   <section class="datapage" id="top" aria-labelledby="name">
     <div class="guilloche" aria-hidden="true"></div>
+    <canvas class="plate" aria-hidden="true"></canvas>
+    <div class="rosette" aria-hidden="true"><canvas class="rosette-base"></canvas><canvas class="rosette-drift"></canvas></div>
     <div class="dp-head">
       <p class="dp-kind">Security clearance dossier</p>
       <p class="dp-no">No. CVE-2024-22513</p>
@@ -274,6 +276,7 @@
 </main>
 </div>
 
+<script src="assets/js/engraving.js" defer></script>
 <script src="assets/js/github.js" defer></script>
 </body>
 </html>

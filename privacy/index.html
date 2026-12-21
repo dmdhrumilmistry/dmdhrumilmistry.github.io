@@ -101,7 +101,7 @@
       <p>Prema is a private app for two partners. It has no account and no Prema server: the two phones talk to each other, and everything is stored on them.</p>
 
       <h3>What is stored on your phone</h3>
-      <p>Your name and color, messages, photos, moods, answers, special dates, bucket list, love taps, settings and, only if you turn it on, your approximate location. Prema encrypts this with a key held by the Android Keystore, and Android cloud backup is turned off for it.</p>
+      <p>Your name, color and profile photo, messages, photos, moods, answers, special dates, bucket list, love taps, shared places such as home and work, settings and, only if you turn it on, your location. Prema encrypts this with a key held by the Android Keystore, and Android cloud backup is turned off for it.</p>
 
       <h3>What is shared, and with whom</h3>
       <p>What you create in Prema is shared only with the partner you paired with, end-to-end encrypted so that nobody else can read it, including me. Your Prema Plus status is shared too, so that one purchase unlocks Plus for both of you.</p>
@@ -110,14 +110,16 @@
       <ul>
         <li><strong>Directly between your phones</strong> over an encrypted WebRTC connection. To connect, each phone learns the other's IP address.</li>
         <li><strong>STUN servers</strong> run by Google and Cloudflare help the phones find a route to each other. They see your IP address, not your content.</li>
+        <li><strong>OpenStreetMap tile servers</strong> provide the map images when you open a map. They see your IP address and which map area is shown, not who you are or anything you share in Prema. Map images are cached on the phone.</li>
         <li><strong>Public Nostr relays</strong> (by default relay.damus.io, nos.lol, relay.primal.net and relay.snort.social) hold encrypted messages when the other phone is offline, for up to 14 days. Relays see your IP address, when messages are sent and how big they are, but not what they say or who you are.</li>
       </ul>
 
       <h3>Permissions</h3>
       <ul>
         <li><strong>Camera:</strong> to scan your partner's invite QR code. Images are processed on the phone and never saved or sent.</li>
-        <li><strong>Approximate location (optional):</strong> to show how far apart you are. It's off until you turn it on, rounded to about 100 m, and sent only to your partner.</li>
-        <li><strong>Notifications:</strong> for messages and love taps.</li>
+        <li><strong>Location (optional):</strong> to show where you both are on a map, how far apart you are, and when one of you arrives at or leaves a shared place. It's off until you turn it on, rounded to about 100 m, and sent only to your partner. If you also allow location "all the time", Prema updates it in the background while closed. When you send an SOS, your location is sent to your partner more precisely, to about 10 m, if your phone can find it.</li>
+        <li><strong>Notifications and full-screen alerts:</strong> for messages, love taps, and ring and SOS alerts from your partner. An alert plays an alarm at full volume, vibrates and flashes the camera light.</li>
+        <li><strong>Running in the background (optional):</strong> "Stay connected" keeps the encrypted connection open while Prema is closed, so messages arrive right away. Android shows a small notification while it runs. It also starts again after the phone restarts.</li>
         <li><strong>Photos:</strong> only the photos you pick with Android's photo picker. Prema can't see the rest of your library.</li>
         <li><strong>Internet:</strong> to reach your partner's phone and the relays.</li>
       </ul>
@@ -132,7 +134,7 @@
       <p>Uninstall Prema, or clear its data in Android settings, to delete everything on your phone. Your partner's copy stays on their phone until they do the same. Copies waiting on relays expire within 14 days. I can't see or delete your data, because I never receive it.</p>
 
       <h3>No ads or tracking</h3>
-      <p>Prema contains no ads and no analytics, tracking or crash-reporting code.</p>
+      <p>Prema contains no ads and no analytics or tracking code. If Prema crashes, a report (the error and the app and Android versions, never your content) is kept only on your phone. You can copy it from Settings and send it to me if you choose; nothing is sent automatically.</p>
 
       <h3>Age</h3>
       <p>Prema is meant for adults aged 18 and over.</p>

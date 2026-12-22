@@ -101,15 +101,15 @@
       <p>Prema is a private app for two partners. It has no account and no Prema server: the two phones talk to each other, and everything is stored on them.</p>
 
       <h3>What is stored on your phone</h3>
-      <p>Your name, color, profile photo, status and note, messages, photos, voice notes, a list of your calls (when, how long and how they ended, never the sound or picture), moods, answers, letters, the jar of little things, special dates, your next meeting, bucket list, love taps, shared places such as home and work, settings and, only if you turn it on, your location. Prema encrypts this with a key held by the Android Keystore, and Android cloud backup is turned off for it.</p>
+      <p>Your name, color, profile photo, status and note, messages, photos, videos, stickers, drawings, voice notes, a list of your calls (when, how long and how they ended, never the sound or picture), moods, answers, letters, the jar of little things, special dates, your next meeting, reminders, bucket list, love taps, shared places such as home and work, settings and, only if you turn it on, your location. Prema encrypts this with a key held by the Android Keystore, and Android cloud backup is turned off for it.</p>
 
       <h3>What is shared, and with whom</h3>
-      <p>What you create in Prema is shared only with the partner you paired with, end-to-end encrypted so that nobody else can read it, including me. Your Prema Plus status is shared too, so that one purchase unlocks Plus for both of you. While you have a next meeting set, your phone's offset from UTC is shared as well, to show your partner your local time.</p>
-      <p>Letters that open later are sent right away and wait on your partner's phone until their day. A photo sent to view once is deleted from both phones after it's opened; if it went through a relay, an encrypted copy can stay there for up to 3 days.</p>
+      <p>What you create in Prema is shared only with the partner you paired with, end-to-end encrypted so that nobody else can read it, including me. Your Prema Plus status is shared too, so that one purchase unlocks Plus for both of you. Your phone's battery level, whether it's charging, and its offset from UTC are shared as well, to show your partner your battery and local time. You can turn the battery off in Settings.</p>
+      <p>Letters that open later are sent right away and wait on your partner's phone until their day. Photos and videos you add to "Your day" are deleted from both phones after 24 hours, unless your partner saves them to their gallery. Videos are made smaller on your phone before they're sent, which also removes the place where they were recorded. A photo sent to view once is deleted from both phones after it's opened; if it went through a relay, an encrypted copy can stay there for up to 3 days.</p>
 
       <h3>How it travels</h3>
       <ul>
-        <li><strong>Directly between your phones</strong> over an encrypted WebRTC connection. To connect, each phone learns the other's IP address. Voice and video calls and the thumb kiss only ever go this way.</li>
+        <li><strong>Directly between your phones</strong> over an encrypted WebRTC connection. To connect, each phone learns the other's IP address. Voice and video calls, the thumb kiss and what you draw while you draw it only ever go this way.</li>
         <li><strong>STUN servers</strong> run by Google and Cloudflare help the phones find a route to each other. They see your IP address, not your content.</li>
         <li><strong>OpenStreetMap tile servers</strong> provide the map images when you open a map. They see your IP address and which map area is shown, not who you are or anything you share in Prema. Map images are cached on the phone.</li>
         <li><strong>Public Nostr relays</strong> (by default relay.damus.io, nos.lol, relay.primal.net and relay.snort.social) hold encrypted messages when the other phone is offline, for up to 14 days. Relays see your IP address, when messages are sent and how big they are, but not what they say or who you are.</li>
@@ -117,13 +117,13 @@
 
       <h3>Permissions</h3>
       <ul>
-        <li><strong>Camera:</strong> to scan your partner's invite QR code, where images are processed on the phone and never saved or sent, and for video calls, where the picture goes only to your partner and is never recorded.</li>
+        <li><strong>Camera:</strong> to scan your partner's invite QR code, where images are processed on the phone and never saved or sent, for photos and videos you take for "Your day", which your phone's camera app records, and for video calls, where the picture goes only to your partner and is never recorded.</li>
         <li><strong>Microphone:</strong> for voice notes and calls. It's used only while you record or talk. Voice notes are encrypted and sent only to your partner. Calls are never recorded.</li>
         <li><strong>Fingerprint or face (optional):</strong> to unlock Prema. Android does the check, and Prema never sees or stores your fingerprint or face.</li>
-        <li><strong>Location (optional):</strong> to show where you both are on a map, how far apart you are, and when one of you arrives at or leaves a shared place. It's off until you turn it on, rounded to about 100 m, and sent only to your partner. If you also allow location "all the time", Prema updates it in the background while closed. When you send an SOS, your location is sent to your partner more precisely, to about 10 m, if your phone can find it.</li>
+        <li><strong>Location (optional):</strong> to show where you both are on a map, how far apart you are, and when one of you arrives at or leaves a shared place. It's off until you turn it on, rounded to about 100 m unless you turn on precise location, and sent only to your partner. If you also allow location "all the time", Prema updates it in the background while closed. When you send an SOS, your location is sent to your partner more precisely, to about 10 m, if your phone can find it.</li>
         <li><strong>Notifications and full-screen alerts:</strong> for messages, love taps, calls, and ring and SOS alerts from your partner. An alert plays an alarm at full volume, vibrates and flashes the camera light.</li>
         <li><strong>Running in the background (optional):</strong> "Stay connected" keeps the encrypted connection open while Prema is closed, so messages arrive right away. Android shows a small notification while it runs. It also starts again after the phone restarts.</li>
-        <li><strong>Photos:</strong> only the photos you pick with Android's photo picker. Prema can't see the rest of your library. Photos you save, or let Prema save, to your gallery are ordinary files that other apps and your phone's photo backup can read. On Android 9 this needs the storage permission.</li>
+        <li><strong>Photos:</strong> only the photos and videos you pick with Android's photo picker. Prema can't see the rest of your library. Photos and videos you save, or let Prema save, to your gallery are ordinary files that other apps and your phone's photo backup can read. On Android 9 this needs the storage permission.</li>
         <li><strong>Internet:</strong> to reach your partner's phone and the relays.</li>
       </ul>
 

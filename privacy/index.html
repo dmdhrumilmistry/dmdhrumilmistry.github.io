@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy - Dhrumil Mistry</title>
-<meta name="description" content="Privacy policy for the website, apps and tools published by Dhrumil Mistry, including Prema.">
+<meta name="description" content="Privacy policy for the website, apps and tools published by Dhrumil Mistry, including Prema and Priyah.">
 <meta name="author" content="Dhrumil Mistry">
 <meta name="theme-color" content="#dfe7e1">
 <link rel="canonical" href="https://dmdhrumilmistry.github.io/privacy/">
@@ -35,6 +35,7 @@
     <a href="../">Home</a>
     <a href="#general">Policy</a>
     <a href="#prema">Prema</a>
+    <a href="#priyah">Priyah</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -48,7 +49,7 @@
       <h1 id="h-general" style="font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 800; font-stretch: 75%;">Privacy policy</h1>
     </header>
     <div class="page-body prose">
-      <p class="meta">Effective December 23, 2026</p>
+      <p class="meta">Effective December 25, 2026</p>
       <p>This policy covers this website (dmdhrumilmistry.github.io) and the apps, tools and websites I publish, Dhrumil Mistry, an independent developer based in Mumbai, India. Where an app has its own section below, that section adds the details for that app.</p>
 
       <div class="summary">
@@ -79,7 +80,7 @@
       <p>Apps ask only for the permissions their features need, and optional ones can be refused or turned off in Android settings at any time. Each app's section explains what it uses them for.</p>
 
       <h3>Children</h3>
-      <p>My apps and websites are not directed at children under 13, and I don't knowingly collect data from them. Some apps, such as Prema, are meant for adults only.</p>
+      <p>My apps and websites are not directed at children under 13, and I don't knowingly collect data from them. Some apps, such as Prema, are meant for adults only. Priyah is set up by a parent or guardian, who decides whether a child in the family uses it. Its section says more.</p>
 
       <h3>Security</h3>
       <p>I build with security first: data that leaves a device is encrypted where an app supports it, and nothing is kept on my side. No system is perfectly secure, so please keep your devices and backups safe too.</p>
@@ -144,6 +145,69 @@
 
       <h3>Age</h3>
       <p>Prema is meant for adults aged 18 and over.</p>
+    </div>
+  </section>
+
+  <section class="page" id="priyah" aria-labelledby="h-priyah">
+    <header class="page-head">
+      <span class="page-no">App</span>
+      <h2 id="h-priyah">Priyah</h2>
+    </header>
+    <div class="page-body prose">
+      <p>Priyah (io.github.dmdhrumilmistry.priyah) is a private app for one family of up to 12 people. It has no account and no Priyah server: the family's phones talk to each other, and everything is stored on them.</p>
+
+      <h3>What is stored on your phone</h3>
+      <p>Your name, color, profile photo, birthday and a line about you, messages, photos, videos, files, voice notes, polls, lists, calendar events, medicines and whether doses were taken, emergency cards (blood type, allergies, medicines and doctor), trips, SOS alerts, shared expenses, a list of calls (never the sound or picture), saved places such as home and school, arrivals at those places, battery levels, settings and, for each person who shares it, their newest location. Priyah encrypts this with a key held by the Android Keystore, and Android cloud backup is turned off for it.</p>
+
+      <h3>What is shared, and with whom</h3>
+      <p>What you create in Priyah is shared only with the people in your family circle, end-to-end encrypted so that nobody else can read it, including me. Emergency cards and medicines are shared with the whole family. Messages between two people can be read only by those two. The other phones in the family help to deliver them, and see that a message was sent, when and about how big it is, but not what it says.</p>
+      <p>Your battery level is shared too, and you can turn that off. The family also sees who has read a message, who watched your day, who looked at the map and who has the family widget on their home screen.</p>
+      <p>Photos and videos you add to "Your day" are deleted after 24 hours. A photo or video sent to open once is deleted from both phones after it's opened. If it went through a relay, an encrypted copy can stay there for up to 3 days.</p>
+
+      <h3>Location</h3>
+      <ul>
+        <li><strong>Off until you turn it on.</strong> Nobody else can turn it on for you, not even a guardian. You can pause or stop it at any time, and your family sees that you did.</li>
+        <li><strong>Exact or rounded</strong> to about 100 m, as you choose. If you also allow location "all the time", Priyah updates it in the background while closed, so that the family map stays current and arrivals are noticed.</li>
+        <li><strong>During an SOS or a trip you start,</strong> your exact location is shared even if sharing is off or paused. It stops when the trip ends, or when you end the SOS, and after 30 minutes at the latest for an SOS.</li>
+        <li><strong>No location history.</strong> Phones keep only the newest position of each person. Arrivals at and departures from places your family saved are kept for 7 days.</li>
+      </ul>
+      <p>Your location goes only to your family's phones. It's never used for ads or anything else.</p>
+
+      <h3>How it travels</h3>
+      <ul>
+        <li><strong>Directly between your family's phones</strong> over an encrypted WebRTC connection. To connect, the phones learn each other's IP addresses. The sound and picture of calls only ever go this way.</li>
+        <li><strong>STUN servers</strong> run by Google and Cloudflare help the phones find a route to each other. They see your IP address, not your content.</li>
+        <li><strong>OpenStreetMap tile servers</strong> provide the map images. They see your IP address and which map area is shown, and so roughly where your family is, but not names or anything you share in Priyah. Map images are cached on the phone.</li>
+        <li><strong>Public Nostr relays</strong> (by default relay.damus.io, nos.lol, relay.primal.net and relay.snort.social) hold encrypted data for phones that are offline, for up to 14 days. Relays see your IP address, when something is sent and how big it is, but not what it says or who you are. You can choose other relays in Settings.</li>
+      </ul>
+
+      <h3>Permissions</h3>
+      <ul>
+        <li><strong>Location (optional):</strong> for the family map, arrivals, trips and SOS, as described above.</li>
+        <li><strong>Camera:</strong> to scan an invite QR code, for photos and videos you take in Priyah, for video calls, and to blink the camera light during an SOS alert. Video calls are never recorded.</li>
+        <li><strong>Microphone:</strong> for voice notes, calls and the sound of videos you record. It's used only while you record or talk. Calls are never recorded.</li>
+        <li><strong>Notifications and full-screen alerts:</strong> for messages, calls, arrivals, reminders, and SOS and ring alerts from your family. An SOS or ring alert plays an alarm at full volume, vibrates and can blink the camera light.</li>
+        <li><strong>Alarms (optional):</strong> to remind you of medicines and notice late arrivals on time.</li>
+        <li><strong>Running in the background (optional):</strong> keeps the encrypted connection open while Priyah is closed, so an SOS, calls and messages can arrive right away. Android shows a notification while it runs. It also starts again after the phone restarts.</li>
+        <li><strong>Fingerprint, face or phone PIN (optional):</strong> to unlock Priyah. Android does the check, and Priyah never sees or stores them.</li>
+        <li><strong>Photos and files:</strong> only the ones you pick. Priyah can't see the rest. What you save from Priyah to your phone is an ordinary file that other apps and your phone's photo backup can read. On Android 9 this needs the storage permission.</li>
+        <li><strong>Internet:</strong> to reach your family's phones, the relays and the map.</li>
+      </ul>
+
+      <h3>Purchases and codes</h3>
+      <p>Priyah Plus is bought through Google Play, which handles the payment. Priyah receives a purchase receipt with an order number, never your card details, and shares it with your family so that Plus works for everyone in it. Plus codes are checked on the phone, offline.</p>
+
+      <h3>Backups</h3>
+      <p>You can export an encrypted backup file with your own password. You choose where it's kept. The storage provider sees an encrypted file and its size, not what's in it. It's never sent to me, and I can't recover a forgotten password.</p>
+
+      <h3>Deleting your data</h3>
+      <p>You can delete messages you sent for everyone. Their phones remove them when they hear about it. "Erase this phone's data" in Settings, or uninstalling Priyah, deletes everything on your phone. Leaving the family stops the sharing. What the others received before stays on their phones until they delete it. Encrypted copies on relays are marked to expire within 14 days. I can't see or delete your data, because I never receive it.</p>
+
+      <h3>No ads or tracking</h3>
+      <p>Priyah contains no ads and no analytics or tracking code. If Priyah crashes, a report (the error, the time, the app and Android versions and your phone's model, never your content) is kept only on your phone. You can copy it from Settings and send it to me if you choose; nothing is sent automatically.</p>
+
+      <h3>Children</h3>
+      <p>Priyah is meant to be set up by a parent or guardian. People join only with an invite from a guardian of the family, and both sides confirm it. If a child's phone is part of the family, what it shares goes only to the family's phones, as for everyone else, and never to me. A parent or guardian can remove a phone from the family or erase Priyah from it at any time.</p>
     </div>
   </section>
 

@@ -16,7 +16,7 @@ Live at [dmdhrumilmistry.github.io](https://dmdhrumilmistry.github.io).
 | Path | Purpose |
 | --- | --- |
 | `index.html` | All page content |
-| `privacy/index.html` | Privacy policy for the site and all apps, with a section per app (Prema) |
+| `privacy/index.html` | Privacy policy for the site and all apps, with a section per app (Prema, Priyah) |
 | `assets/css/site.css` | Styles |
 | `assets/js/github.js` | Loads, caches and renders GitHub projects and stats |
 | `assets/data/github.json` | Offline snapshot of GitHub data |

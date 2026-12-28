@@ -49,7 +49,7 @@
       <h1 id="h-general" style="font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 800; font-stretch: 75%;">Privacy policy</h1>
     </header>
     <div class="page-body prose">
-      <p class="meta">Effective December 25, 2026</p>
+      <p class="meta">Effective December 28, 2026</p>
       <p>This policy covers this website (dmdhrumilmistry.github.io) and the apps, tools and websites I publish, Dhrumil Mistry, an independent developer based in Mumbai, India. Where an app has its own section below, that section adds the details for that app.</p>
 
       <div class="summary">
@@ -114,8 +114,12 @@
         <li><strong>Directly between your phones</strong> over an encrypted WebRTC connection. To connect, each phone learns the other's IP address. Voice and video calls, a shared screen, a video you watch together, the thumb kiss and what you draw while you draw it only ever go this way.</li>
         <li><strong>STUN servers</strong> run by Google and Cloudflare help the phones find a route to each other. They see your IP address, not your content.</li>
         <li><strong>OpenStreetMap tile servers</strong> provide the map images when you open a map. They see your IP address and which map area is shown, not who you are or anything you share in Prema. Map images are cached on the phone.</li>
+        <li><strong>Google's push service</strong> (Firebase Cloud Messaging) wakes your phone when something new arrives while Prema is closed. This is on by default, and you can turn it off, see below. Your partner's phone sends the push straight to Google, and yours does the same for your partner. Google sees which phone is woken, when, and the IP address of the phone that sent the push, so it could tell that the two phones belong together. It never sees your messages, your names or what the push is about: the push holds only a small sealed note of a fixed size, which says what kind of thing is new and when, and only your two phones can open it. Now and then your phone sends a push to itself, to check that they arrive.</li>
         <li><strong>Public Nostr relays</strong> (by default relay.damus.io, nos.lol, relay.primal.net and relay.snort.social) hold encrypted messages when the other phone is offline, for up to 14 days. Relays see your IP address, when messages are sent and how big they are, but not what they say or who you are.</li>
       </ul>
+
+      <h3>Choosing how messages arrive</h3>
+      <p>In Prema, open Settings and tap "While Prema is closed". You can choose between Google push, Prema's own connection, and only checking now and then. With either of the last two, your phone gives up its push address, and your two phones stop waking each other through Google as soon as both know about it. If your partner keeps Google push on, their phone may still check now and then that a push to itself would arrive. Erasing Prema gives up the address too. Google handles push data under its own <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
 
       <h3>Permissions</h3>
       <ul>
@@ -126,7 +130,7 @@
         <li><strong>Fingerprint or face (optional):</strong> to unlock Prema. Android does the check, and Prema never sees or stores your fingerprint or face.</li>
         <li><strong>Location (optional):</strong> to show where you both are on a map, how far apart you are, and when one of you arrives at or leaves a shared place. It's off until you turn it on, rounded to about 100 m unless you turn on precise location, and sent only to your partner. If you also allow location "all the time", Prema updates it in the background while closed. When you send an SOS, your location is sent to your partner more precisely, to about 10 m, if your phone can find it.</li>
         <li><strong>Notifications and full-screen alerts:</strong> for messages, love taps, calls, and ring and SOS alerts from your partner. An alert plays an alarm at full volume, vibrates and flashes the camera light.</li>
-        <li><strong>Running in the background (optional):</strong> "Stay connected" keeps the encrypted connection open while Prema is closed, so messages arrive right away. Android shows a small notification while it runs. It also starts again after the phone restarts.</li>
+        <li><strong>Running in the background:</strong> after a push, Prema runs for a few seconds to fetch what's new. If you choose Prema's own connection instead of Google push, or if push doesn't work on one of your two phones, Prema keeps an encrypted connection to the relays open while it's closed. Android may show a small notification while it runs. It also starts again after the phone restarts, and checks for messages about every 15 minutes.</li>
         <li><strong>Photos:</strong> only the photos and videos you pick with Android's photo picker. Prema can't see the rest of your library. Photos and videos you save, or let Prema save, to your gallery are ordinary files that other apps and your phone's photo backup can read. On Android 9 this needs the storage permission.</li>
         <li><strong>Internet:</strong> to reach your partner's phone and the relays.</li>
       </ul>
